@@ -5,6 +5,7 @@ We have created several standalone repositories, including examples and crates t
 ## Crates
 
 - [VM](https://github.com/nervosnetwork/ckb-vm): Self-explanatory.
+- [lru-cache](https://github.com/nervosnetwork/lru-cache)
 
 ## Examples
 
