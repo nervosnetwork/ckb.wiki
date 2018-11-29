@@ -5,6 +5,7 @@ We have created several standalone repositories, including examples and crates t
 ## Crates
 
 - [VM](https://github.com/nervosnetwork/ckb-vm): Self-explanatory.
+- [ckb-contract-debugger](https://github.com/nervosnetwork/ckb-contract-debugger): A debugger used to aid CKB contract development. CLI based for now, might expand to web later.
 - [lru-cache](https://github.com/nervosnetwork/lru-cache)
 
 ## Examples
