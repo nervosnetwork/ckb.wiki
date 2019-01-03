@@ -1,4 +1,5 @@
 - [[PoW Engines]]
 - [[Known Issues]]
+- [[Project Management Notes]]
 - [[Patterns]]
 - [[Repositories]]
