@@ -1,4 +1,3 @@
 - [[PoW Engines]]
 - [[Project Management Notes]]
-- [[Patterns]]
 - [[Repositories]]
