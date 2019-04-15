@@ -8,6 +8,7 @@ Payload fields in CKB Address
 |    0x01    | bin-idx (Byte[4])|  PK/PKHash  | {version:0, binary_hash: libs[p1], args:[p2]} |
 
 Algorithms identified by bin-idx
+
 |     bin-idx    |  libs[bin-idex]     | args |
 |----------------|---------------------|------|
 |     "SP2K"     | SECP256K1 algorithm |  PK  |
