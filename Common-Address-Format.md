@@ -14,6 +14,6 @@ Algorithms identified by bin-idx
 |     "SP2K"     | SECP256K1 algorithm |  PK  |
 |     "SP2R"     | SECP256R1 algorithm |  PK  |
 |     "P2PH"     | SECP256K1 + blake160| blake160(pk)  |
-|     'P2PK"     | Alias of SP2K       |  PK  |
+|     "P2PK"     | Alias of SP2K       |  PK  |
 
 * `blake160` means taking the first 160 bits of blake2b hash results
