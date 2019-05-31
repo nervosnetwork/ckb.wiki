@@ -1,3 +1,0 @@
-- [[PoW Engines]]
-- [[Repositories]]
-- [[Docs]]
