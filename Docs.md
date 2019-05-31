@@ -1,1 +1,0 @@
-See [nervosnetwork/docs](https://github.com/nervosnetwork/docs)
