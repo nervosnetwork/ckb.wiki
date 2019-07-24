@@ -4,10 +4,10 @@ Payload fields in CKB Address
 
 |   type     |    parameter1    | parameter2  | lock script |
 |------------|------------------|-------------|-------------|
-|    0x01    | 1 byte index |  PK/PKHash  | {code_hash: libs[p1], args:[p2]} |
+|    0x01    | 1 byte code hash index |  PK/PKHash  | {code_hash: libs[p1], args:[p2]} |
 |    other   | reserved  |  --   | -- |
 
-Algorithms identified by bin-idx
+Algorithms identified by code hash index
 
 |     code hash index  | code_hash    | args |
 |----------------|---------------------|------|
