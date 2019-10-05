@@ -6,6 +6,8 @@ The version v0.22.0-rc3 does not bundle the final testnet configurations, so ens
 echo SECRETS_TO_REVEAL_ON_6AM | ckb init -c testnet --import-spec - --force
 ```
 
+The command should create a file `specs/testnet.toml` in the ckb directory.
+
 Start the node and check the genesis hash:
 
 ```
