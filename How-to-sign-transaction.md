@@ -1,0 +1,1 @@
+https://github.com/nervosnetwork/ckb-system-scripts/wiki/How-to-sign-transaction
