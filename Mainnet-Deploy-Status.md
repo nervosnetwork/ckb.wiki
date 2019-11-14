@@ -1,2 +1,2 @@
-- 2019-11-14 15:10:47: `ckb-gbg -t 79` and change the `compact_target` to `0x20010000` in lima.toml. The genesis hash is `0xe486720642a5a26023d0b83fdaeba30edfe1b90f1954ab7dfaeb37a58b8d7e01 `.
+- 2019-11-14 15:10:47: `ckb-gbg -t 79` and change the `compact_target` to `0x20010000` in lima.toml. The genesis hash is `0xe486720642a5a26023d0b83fdaeba30edfe1b90f1954ab7dfaeb37a58b8d7e01`.
 - 2019-11-13: `ckb-gbg -t 73` and change the `compact_target` to `0x20010000` in lima.toml. The genesis hash is `0x9a3ee36da83b50ccd256ac4ecba566cd44fdde24425d92694a33c144dee945ea`.
