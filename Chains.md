@@ -5,6 +5,10 @@
 - **init command**: `ckb init --chain mainnet`
 - **launched at**: 2019-11-15 21:11:00 UTC
 
+## aggron (testnet)
+
+Will launch at about 2019-11-16 06:00:00 UTC
+
 ## rylai (testnet, deprecated)
 
 - **ckb version**: v0.24.0
@@ -13,10 +17,6 @@
 - **launched at**: 2019-11-02 06:00:00 UTC
 
 Will stop at about 2019-11-16 06:00:00 UTC
-
-## aggron (testnet)
-
-Will launch at about 2019-11-16 06:00:00 UTC
 
 ## staging
 
