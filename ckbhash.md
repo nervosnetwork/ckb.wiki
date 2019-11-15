@@ -1,7 +1,3 @@
----
-tags: Cryptography
----
-
 CKB uses [blake2b](https://blake2.net/blake2.pdf) as the default hash algorithm with following configurations:
 
 - output digest size: 32
@@ -28,3 +24,4 @@ class TestCKBBlake2b(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 ```
+
