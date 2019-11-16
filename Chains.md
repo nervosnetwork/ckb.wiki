@@ -7,7 +7,7 @@
 
 ## aggron (testnet)
 
-Will launch at about 2019-11-16 06:00:00 UTC
+Will launch at about 2019-11-17 06:00:00 UTC
 
 ## rylai (testnet, deprecated)
 
@@ -16,7 +16,7 @@ Will launch at about 2019-11-16 06:00:00 UTC
 - **init command**: `ckb init --chain testnet`
 - **launched at**: 2019-11-02 06:00:00 UTC
 
-Will stop at about 2019-11-16 06:00:00 UTC
+Will stop at about 2019-11-17 06:00:00 UTC
 
 ## staging
 
