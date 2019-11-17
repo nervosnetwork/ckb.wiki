@@ -12,9 +12,3 @@
 - **init command**: `ckb init --chain testnet`
 - **launched at**: 2019-11-17 08:00:00 UTC
 
-## Staging
-
-- **ckb version**: v0.25.2
-- **genesis hash**: 0x9aaa570ddd2c62a5e9bdef06b75b5c260239f7e0731c90d5a943a301a6e87c2c
-- **init command**: `ckb init --chain staging`
-- **launched at**: 2019-11-15 02:00:00 UTC
