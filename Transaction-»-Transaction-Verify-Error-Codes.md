@@ -1,0 +1,1 @@
+See https://github.com/nervosnetwork/ckb-system-scripts/wiki/Error-codes
