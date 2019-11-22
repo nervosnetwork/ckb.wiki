@@ -31,7 +31,7 @@ def compact_to_target(compact):
 
 def target_to_compact(target):
     bits = (target).bit_length()
-    exponent = ((bits + 7) / 8)
+    exponent = ((bits + 7) // 8)
     compact = target << (
         8 * (3 - exponent)) if exponent <= 3 else (target >> (8 * (exponent - 3)))
     compact = (compact | (exponent << 24))
