@@ -56,5 +56,6 @@ class TestCompactTarget(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 ```
+more https://github.com/nervosnetwork/ckb/blob/develop/util/types/src/utilities/difficulty.rs#L103
 
 
