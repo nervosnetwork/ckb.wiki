@@ -20,11 +20,11 @@ def compact_to_target(compact):
     mantissa = compact & 0x00ffffff
     rtn = 0
     if (exponent <= 3):
-        mantissa = mantissa >> (8 * (3 - exponent))
+        mantissa >>= (8 * (3 - exponent))
         rtn = mantissa
     else:
         rtn = mantissa
-        rtn = rtn << (8 * (exponent - 3))
+        rtn <<= (8 * (exponent - 3))
     overflow = mantissa != 0 and (exponent > 32)
     return rtn, overflow
 
@@ -55,6 +55,7 @@ class TestCompactTarget(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
 ```
 more https://github.com/nervosnetwork/ckb/blob/develop/util/types/src/utilities/difficulty.rs#L103
 
