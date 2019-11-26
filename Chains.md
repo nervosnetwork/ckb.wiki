@@ -10,7 +10,7 @@
 We'll reset the testnet whenever there's no new blocks in an hour, see [details](https://gist.github.com/doitian/573513c345165c0fe4f3504ebc1c8f9f).
 
 - **ckb version**: >= v0.25.2
-- **genesis hash**: 0xaac7df2cd822df88ebf9929feabb01f7bf56b866c16ccd4e66a8176b74e45cc5
-- **init command**: `ckb init --chain testnet`
-- **launched at**: 2019-11-17 08:00:00 UTC
+- **genesis hash**: 0x184ac4658ed0c04a126551257990db132366cac22ab6270bbbc1f8c3220f302d
+- **init command**: `ckb init --chain testnet --import-spec ./aggron.toml`
+- **launched at**: 2019-11-26 04:00:00 UTC
 
