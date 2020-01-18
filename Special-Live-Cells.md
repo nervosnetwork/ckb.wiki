@@ -1,0 +1,25 @@
+# Testnet
+## duktape VM
+The VM cell is deployed in transaction `0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb` output index `0`.
+We should put the `out_point` in `cell_deps`, looks like below:
+``` javascript
+{
+  "out_point": {
+    "tx_hash": "0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb",
+    "index": "0x0"
+  },
+  "dep_type": "code"
+}
+```
+And your type script may use this VM like below:
+``` javascript
+{
+  "code_hash": "0xd07da7b89ee6570900a68bd26ebf6bb9abe8350d8af6c2a7aebd315154b1d810",
+  "hash_type": "data",
+  "args": "0x<your javascript code in hex>",
+}
+```
+[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0x6d55123d4adc8be44a2971931239d6683b575fee5c57bd329dbeaaf92e1b1e18).
+
+If you want deploy by yourself, please see [this article](https://xuejie.space/2019_07_13_introduction_to_ckb_script_programming_script_basics/#introducing-duktape).
+
