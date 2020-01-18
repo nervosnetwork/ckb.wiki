@@ -19,7 +19,11 @@ And your type script may use this VM like below:
   "args": "0x<your javascript code in hex>",
 }
 ```
-[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0x6d55123d4adc8be44a2971931239d6683b575fee5c57bd329dbeaaf92e1b1e18).
+[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0x6d55123d4adc8be44a2971931239d6683b575fee5c57bd329dbeaaf92e1b1e18). If your logger(in `ckb.toml`) filter set to `filter = "info,ckb-script=debug"` you will see a log like this:
+
+```
+DEBUG ckb-script  script group: Byte32(0xb3f9592e2b4cfa6c2037aa0658f5aca4704f878e3f23901f9e22678d074d3605) DEBUG OUTPUT: I'm running in JS!
+```
 
 If you want deploy by yourself, please see [this article](https://xuejie.space/2019_07_13_introduction_to_ckb_script_programming_script_basics/#introducing-duktape).
 
