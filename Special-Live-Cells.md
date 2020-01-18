@@ -27,3 +27,23 @@ DEBUG ckb-script  script group: Byte32(0xb3f9592e2b4cfa6c2037aa0658f5aca4704f878
 
 If you want deploy by yourself, please see [this article](https://xuejie.space/2019_07_13_introduction_to_ckb_script_programming_script_basics/#introducing-duktape).
 
+## mruby VM
+The VM cell is deployed in transaction [`0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0`](https://explorer.nervos.org/aggron/transaction/0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0) output index `0`.
+We should put the `out_point` in `cell_deps`, looks like below:
+``` javascript
+{
+  "out_point": {
+    "tx_hash": "0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0",
+    "index": "0x0"
+  },
+  "dep_type": "code"
+}
+```
+And your type script may use this VM like below:
+``` javascript
+{
+  "code_hash": "0x9285fad8aeecf7c1066690dc3e8534a333a85254677b8bac0d2f3bfc6336dc5e",
+  "hash_type": "data",
+  "args": "0x<your ruby code in hex>",
+}
+```
