@@ -48,7 +48,9 @@ And your type script may use this VM like below:
 }
 ```
 
-Deploy by yourself:
+Below is the steps to deploy by yourself.
+
+Step 1, build the mruby binary:
 ```
 $ git clone --recursive https://github.com/nervosnetwork/ckb-mruby
 $ cd ckb-mruby
@@ -58,10 +60,15 @@ root@982d1e906b76:/# apt-get install -y ruby
 root@982d1e906b76:/# cd /code
 root@982d1e906b76:/code# make
 root@982d1e906b76:/code# exit
+```
 
+Step 2, deploy the binary via create a cell with the binary data:
+```
 $ ckb-cli wallet transfer --from-account <from-account> --to-address <to-address> --capacity 462000 --to-data-path build/entry --tx-fee 0.01
 0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0
+```
 
-# To query the data hash of the binary
+Step 3, query the data hash of the binary:
+```
 $ ckb-cli rpc get_live_cell --tx-hash 0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0 --index 0 --with-data
 ```
