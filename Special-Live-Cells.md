@@ -1,5 +1,5 @@
 # Testnet
-## duktape VM
+## duktape VM (JavaScript)
 The VM cell is deployed in transaction [`0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb`](https://explorer.nervos.org/aggron/transaction/0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb) output index `0`.
 We should put the `out_point` in `cell_deps`, looks like below:
 ``` javascript
@@ -27,7 +27,7 @@ DEBUG ckb-script  script group: Byte32(0xb3f9592e2b4cfa6c2037aa0658f5aca4704f878
 
 If you want deploy by yourself, please see [this article](https://xuejie.space/2019_07_13_introduction_to_ckb_script_programming_script_basics/#introducing-duktape).
 
-## mruby VM
+## mruby VM (Ruby)
 The VM cell is deployed in transaction [`0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0`](https://explorer.nervos.org/aggron/transaction/0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0) output index `0`.
 We should put the `out_point` in `cell_deps`, looks like below:
 ``` javascript
