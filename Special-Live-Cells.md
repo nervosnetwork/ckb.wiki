@@ -47,3 +47,21 @@ And your type script may use this VM like below:
   "args": "0x<your ruby code in hex>",
 }
 ```
+
+Deploy by yourself:
+```
+$ git clone --recursive https://github.com/nervosnetwork/ckb-mruby
+$ cd ckb-mruby
+$ sudo docker run --rm -it -v `pwd`:/code nervos/ckb-riscv-gnu-toolchain:bionic-20191012 bash
+root@982d1e906b76:/# apt-get update
+root@982d1e906b76:/# apt-get install -y ruby
+root@982d1e906b76:/# cd /code
+root@982d1e906b76:/code# make
+root@982d1e906b76:/code# exit
+
+$ ckb-cli wallet transfer --from-account <from-account> --to-address <to-address> --capacity 462000 --to-data-path build/entry --tx-fee 0.01
+0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0
+
+# To query the data hash of the binary
+$ ckb-cli rpc get_live_cell --tx-hash 0x2723fa7138b7a0ad8c352726404b254854de764f5ccfa29728cfd1610ada63d0 --index 0 --with-data
+```
