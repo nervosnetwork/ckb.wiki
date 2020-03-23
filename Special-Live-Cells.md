@@ -2,13 +2,15 @@
 
 TODO: obsoleted
 
+genesis hash: `0x63547ecf6fc22d1325980c524b268b4a044d49cda3efbd584c0a8c8b9faaf9e1`
+
 ## duktape VM (JavaScript)
-The VM cell is deployed in transaction [`0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb`](https://explorer.nervos.org/aggron/transaction/0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb) output index `0`.
+The VM cell is deployed in transaction [`0x5ce80253fcbd295ec05d14aa64763b77b36c0a61f91747cfb7e5fe766fee18dc`](https://explorer.nervos.org/aggron/transaction/0x5ce80253fcbd295ec05d14aa64763b77b36c0a61f91747cfb7e5fe766fee18dc) output index `0`.
 We should put the `out_point` in `cell_deps`, looks like below:
 ``` javascript
 {
   "out_point": {
-    "tx_hash": "0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb",
+    "tx_hash": "0x5ce80253fcbd295ec05d14aa64763b77b36c0a61f91747cfb7e5fe766fee18dc",
     "index": "0x0"
   },
   "dep_type": "code"
