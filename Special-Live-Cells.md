@@ -1,4 +1,7 @@
 # Testnet
+
+TODO: obsoleted
+
 ## duktape VM (JavaScript)
 The VM cell is deployed in transaction [`0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb`](https://explorer.nervos.org/aggron/transaction/0xc932e3e8025b8a71380da24046d340d57c751c1240484a412f9bb013344afcbb) output index `0`.
 We should put the `out_point` in `cell_deps`, looks like below:
