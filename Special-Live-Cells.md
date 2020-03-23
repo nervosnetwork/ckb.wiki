@@ -1,7 +1,5 @@
 # Testnet
 
-TODO: obsoleted
-
 genesis hash: `0x63547ecf6fc22d1325980c524b268b4a044d49cda3efbd584c0a8c8b9faaf9e1`
 
 ## duktape VM (JavaScript)
@@ -24,10 +22,10 @@ And your type script may use this VM like below:
   "args": "0x<your javascript code in hex>",
 }
 ```
-[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0x6d55123d4adc8be44a2971931239d6683b575fee5c57bd329dbeaaf92e1b1e18). If your logger(in `ckb.toml`) filter set to `filter = "info,ckb-script=debug"` you will see a log like this:
+[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0xd91d3f49fd1d357b6ea2c3cf7fa7210cf3a0d4eb559d55c10d48a5c806b00eb5). If your logger(in `ckb.toml`) filter set to `filter = "info,ckb-script=debug"` you will see a log like this:
 
 ```
-DEBUG ckb-script  script group: Byte32(0xb3f9592e2b4cfa6c2037aa0658f5aca4704f878e3f23901f9e22678d074d3605) DEBUG OUTPUT: I'm running in JS!
+DEBUG ckb-script  script group: Byte32(0xafe527276275a4a25defee32ed59ecebf4813256866a7577431e5293acd2048b) DEBUG OUTPUT: I'm running in JS!
 ```
 
 If you want deploy by yourself, please see [this article](https://xuejie.space/2019_07_13_introduction_to_ckb_script_programming_script_basics/#introducing-duktape).
