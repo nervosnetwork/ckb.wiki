@@ -9,7 +9,7 @@
 
 - **ckb version**: >= v0.30.1 (latest stable is recommended)
 - **genesis hash**: 0x63547ecf6fc22d1325980c524b268b4a044d49cda3efbd584c0a8c8b9faaf9e1
-- **init command**: `ckb init --chain testnet --import-spec ./testnet.toml`
+- **init command**: `ckb init --chain testnet`
 - **launched at**: 2020-03-23 04:00:00 UTC
 
 We are going to deploy a PoA (Proof of Authority) algorithm to create blocks in the testnet. However, it will take some time to develop. Before that we will reset the testnet regularly whenever there's no new blocks in an hour.
