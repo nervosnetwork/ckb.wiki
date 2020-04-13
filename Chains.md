@@ -7,8 +7,6 @@
 
 ## Aggron Testnet
 
-We'll reset the testnet whenever there's no new blocks in an hour, see [details](https://gist.github.com/doitian/573513c345165c0fe4f3504ebc1c8f9f).
-
 - **ckb version**: >= v0.30.1 (latest stable is recommended)
 - **genesis hash**: 0x63547ecf6fc22d1325980c524b268b4a044d49cda3efbd584c0a8c8b9faaf9e1
 - **init command**: `ckb init --chain testnet --import-spec ./testnet.toml`
