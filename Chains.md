@@ -25,7 +25,7 @@ Please confirm that the genesis hash matches the one published here.
 - **ckb version**: >= v0.32.0 (latest stable is recommended)
 - **genesis hash**: 0x10639e0895502b5688a6be8cf69460d76541bfa4821629d86d62ba0aae3f9606
 - **init command**: `ckb init --chain testnet`
-- **launched at**: 2020-05-15 04:00:00 UTC
+- **launched at**: 2020-05-22 04:00:00 UTC
 
 The Testnet will use a different PoW function. It requires version v0.32.0 or above.
 
