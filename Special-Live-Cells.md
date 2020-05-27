@@ -1,14 +1,14 @@
 # Testnet
 
-genesis hash: `0x63547ecf6fc22d1325980c524b268b4a044d49cda3efbd584c0a8c8b9faaf9e1`
+genesis hash: `0x10639e0895502b5688a6be8cf69460d76541bfa4821629d86d62ba0aae3f9606`
 
 ## duktape VM (JavaScript)
-The VM cell is deployed in transaction [`0x5ce80253fcbd295ec05d14aa64763b77b36c0a61f91747cfb7e5fe766fee18dc`](https://explorer.nervos.org/aggron/transaction/0x5ce80253fcbd295ec05d14aa64763b77b36c0a61f91747cfb7e5fe766fee18dc) output index `0`.
+The VM cell is deployed in transaction [`0xff4893d8054a365e505074c1d0ee2cc13e72dd9be4c0487fe7a48478f075b036`](https://explorer.nervos.org/aggron/transaction/0xff4893d8054a365e505074c1d0ee2cc13e72dd9be4c0487fe7a48478f075b036) output index `0`.
 We should put the `out_point` in `cell_deps`, looks like below:
 ``` javascript
 {
   "out_point": {
-    "tx_hash": "0x5ce80253fcbd295ec05d14aa64763b77b36c0a61f91747cfb7e5fe766fee18dc",
+    "tx_hash": "0xff4893d8054a365e505074c1d0ee2cc13e72dd9be4c0487fe7a48478f075b036",
     "index": "0x0"
   },
   "dep_type": "code"
@@ -22,7 +22,7 @@ And your type script may use this VM like below:
   "args": "0x<your javascript code in hex>",
 }
 ```
-[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0xd91d3f49fd1d357b6ea2c3cf7fa7210cf3a0d4eb559d55c10d48a5c806b00eb5). If your logger(in `ckb.toml`) filter set to `filter = "info,ckb-script=debug"` you will see a log like this:
+[Example transaction use duktape VM](https://explorer.nervos.org/aggron/transaction/0xbbe58d19e6177ea16336e566c6cdbb91cb6ad74e0f76ccb17d980e5702e4615a). If your logger(in `ckb.toml`) filter set to `filter = "info,ckb-script=debug"` you will see a log like this:
 
 ```
 DEBUG ckb-script  script group: Byte32(0xafe527276275a4a25defee32ed59ecebf4813256866a7577431e5293acd2048b) DEBUG OUTPUT: I'm running in JS!
@@ -31,12 +31,12 @@ DEBUG ckb-script  script group: Byte32(0xafe527276275a4a25defee32ed59ecebf481325
 If you want deploy by yourself, please see [this article](https://xuejie.space/2019_07_13_introduction_to_ckb_script_programming_script_basics/#introducing-duktape).
 
 ## mruby VM (Ruby)
-The VM cell is deployed in transaction [`0x8b0882715170f078f47ff08b60eff92435a0188ee53a03e5cd52b4d67a66e114`](https://explorer.nervos.org/aggron/transaction/0x8b0882715170f078f47ff08b60eff92435a0188ee53a03e5cd52b4d67a66e114) output index `0`.
+The VM cell is deployed in transaction [`0x1850f997f867b6d3f1154444498a15e9fc4ce080215e34d0c41b33349bcc119a`](https://explorer.nervos.org/aggron/transaction/0x1850f997f867b6d3f1154444498a15e9fc4ce080215e34d0c41b33349bcc119a) output index `0`.
 We should put the `out_point` in `cell_deps`, looks like below:
 ``` javascript
 {
   "out_point": {
-    "tx_hash": "0x8b0882715170f078f47ff08b60eff92435a0188ee53a03e5cd52b4d67a66e114",
+    "tx_hash": "0x1850f997f867b6d3f1154444498a15e9fc4ce080215e34d0c41b33349bcc119a",
     "index": "0x0"
   },
   "dep_type": "code"
@@ -68,10 +68,10 @@ root@982d1e906b76:/code# exit
 Step 2, deploy the binary via create a cell with the binary data:
 ```
 $ ckb-cli wallet transfer --from-account <from-account> --to-address <to-address> --capacity 462000 --to-data-path build/entry --tx-fee 0.01
-0x8b0882715170f078f47ff08b60eff92435a0188ee53a03e5cd52b4d67a66e114
+0x1850f997f867b6d3f1154444498a15e9fc4ce080215e34d0c41b33349bcc119a
 ```
 
 Step 3, query the data hash of the binary:
 ```
-$ ckb-cli rpc get_live_cell --tx-hash 0x8b0882715170f078f47ff08b60eff92435a0188ee53a03e5cd52b4d67a66e114 --index 0 --with-data
+$ ckb-cli rpc get_live_cell --tx-hash 0x1850f997f867b6d3f1154444498a15e9fc4ce080215e34d0c41b33349bcc119a --index 0 --with-data
 ```
