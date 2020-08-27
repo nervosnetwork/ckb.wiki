@@ -1,3 +1,5 @@
+**The wiki is deprecated by the docs site.** [Go to the docs site](https://docs.nervos.org/) | [Contribute to the docs site](https://github.com/nervosnetwork/docs-new)
+
 **RPC `send_transaction` Default Outputs Validator**
 
 Outputs validator prevents improperly formed transactions from entering the tx-pool, in most cases the leading cause of client sending these transactions is simply because of bug code or misusing SDK, which results in a none-unlockable transaction.
