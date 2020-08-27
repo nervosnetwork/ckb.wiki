@@ -1,3 +1,5 @@
+**The wiki is deprecated by the docs site.** [Go to the docs site](https://docs.nervos.org/) | [Contribute to the docs site](https://github.com/nervosnetwork/docs-new)
+
 We list some questions here which later should be published as RFCs.
 
 ## How transaction fees are split between committer and proposer?
