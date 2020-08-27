@@ -1,3 +1,5 @@
+**The wiki is deprecated by the docs site.** [Go to the docs site](https://docs.nervos.org/) | [Contribute to the docs site](https://github.com/nervosnetwork/docs-new)
+
 The transaction output is a cell in CKB. The cell has a field `capacity`, which must be larger than or equal to its occupied capacity.
 
 occupied(cell: Cell) = sum of
