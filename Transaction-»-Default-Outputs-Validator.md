@@ -1,4 +1,4 @@
-# Before ckb 2021 edition
+# Before v0.100.0
 
 **RPC `send_transaction` Default Outputs Validator**
 
@@ -6,7 +6,7 @@ Outputs validator prevents improperly formed transactions from entering the tx-p
 
 **Implementation details**
 
-CKB provides two built-in validators, `default` and `passthrough`.
+CKB provides two built-in validators, `default` and `passthrough`. Only ckb v0.28.0 uses `default` as the default validator and other versions use `passthrough`.
 
 For `default` validator, these checks should conform to the pseudocode described below
 
@@ -24,7 +24,7 @@ transaction.outputs.all{ |output|
 
 For `passthrough` validator, it will skip validation.
 
-# After ckb 2021 edition
+# Since v0.100.0, including its rc and beta versions
 **RPC `send_transaction` Default Outputs Validator**
 
 Outputs validator prevents improperly formed transactions from entering the tx-pool, in most cases the leading cause of client sending these transactions is simply because of bug code or misusing SDK, which results in a none-unlockable transaction.
