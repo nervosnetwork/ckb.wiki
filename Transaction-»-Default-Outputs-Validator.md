@@ -31,7 +31,7 @@ Outputs validator prevents improperly formed transactions from entering the tx-p
 
 **Implementation details**
 
-CKB provides two built-in validators, `well_known_scripts_only` and `passthrough`.
+CKB provides two built-in validators, `well_known_scripts_only` and `passthrough`. When no validator is specified, `well_known_scripts_only` is used.
 
 For `well_known_scripts_only` validator, these checks should conform to the pseudocode described below
 
