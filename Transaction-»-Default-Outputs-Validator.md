@@ -47,4 +47,23 @@ transaction.outputs.all{ |output|
 }
 ```
 
+User can add additional well known scripts to the configuration file `ckb.toml`
+
+```
+[[rpc.extra_well_known_lock_scripts]]
+code_hash = "0x9799bee251b975b82c45a02154ce28cec89c5853ecc14d12b7b8cccfc19e0af4"
+hash_type = "type"
+args = "0x"
+
+[[rpc.extra_well_known_lock_scripts]]
+code_hash = "0x43400de165f0821abf63dcac299bbdf7fd73898675ee4ddb099b0a0d8db63bfb"
+hash_type = "type"
+args = "0x"
+
+[[rpc.extra_well_known_type_scripts]]
+code_hash = "0x5c5069eb0857efc65e1bca0c07df34c31663b3622fd3876c876320fc9634e2a8"
+hash_type = "type"
+args = "0x"
+```
+
 For `passthrough` validator, it will skip validation.
