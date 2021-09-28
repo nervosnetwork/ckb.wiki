@@ -47,6 +47,8 @@ transaction.outputs.all{ |output|
 }
 ```
 
+Please refer to well known scripts list: https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0024-ckb-system-script-list/0024-ckb-system-script-list.md
+
 User can add additional well known scripts to the configuration file `ckb.toml`
 
 ```
