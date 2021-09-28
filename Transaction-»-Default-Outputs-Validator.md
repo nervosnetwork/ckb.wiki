@@ -49,7 +49,7 @@ transaction.outputs.all{ |output|
 
 Please refer to well known scripts list: https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0024-ckb-system-script-list/0024-ckb-system-script-list.md
 
-User can add additional well known scripts to the configuration file `ckb.toml`
+User can add additional well known scripts to the configuration file `ckb.toml`, or use `passthrough` validator to skip outputs validation.
 
 ```
 [[rpc.extra_well_known_lock_scripts]]
@@ -67,5 +67,3 @@ code_hash = "0x5c5069eb0857efc65e1bca0c07df34c31663b3622fd3876c876320fc9634e2a8"
 hash_type = "type"
 args = "0x"
 ```
-
-For `passthrough` validator, it will skip validation.
