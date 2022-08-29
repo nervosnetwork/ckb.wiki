@@ -1,3 +1,7 @@
+These nodes are provided by community members, they may be unstable, incomplete or not work at all, use at your own risk.
+
+You may use these nodes to try out or test some features, but you should not use them for production.
+
 ## ckb
 
 |type|url|
