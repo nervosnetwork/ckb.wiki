@@ -36,7 +36,7 @@ It is recommended to adjust the relevant configurations to connect to more nodes
 
 ## Deployment with docker
 
-On the Linux platform, we enabled the socket `SO_REUSEPORT` option by default to help nodes discover within the network more efficiently. But we don't recommend starting CKB node by docker container with a mapping port model, because it may happen that the outgoing port is randomly mapped.
+On the Linux platform, we enabled the socket `SO_REUSEPORT` option by default to help nodes discover within the network more efficiently. But we don't recommend starting CKB node by docker container with a mapping port model([issue](https://github.com/nervosnetwork/ckb/issues/3667)), because it may happen that the outgoing port is randomly mapped.
 
 If you insist on using docker, then we recommend starting docker with **host network mode**, like this:
 ```
