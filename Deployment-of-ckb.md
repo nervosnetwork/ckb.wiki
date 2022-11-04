@@ -1,4 +1,4 @@
-Joining a ckb network is simply a matter of getting ckb up and running, but if you want to get as many ckb nodes connected to as many nodes as possible, you will need to do some simple configuration of the default ckb configuration and deployment environment.
+Joining a ckb network is simply a matter of getting ckb up and running, but if you want to connect as many nodes as possible, you will need to do some simple configuration of the default ckb configuration and deployment environment.
 
 ## configuration
 
