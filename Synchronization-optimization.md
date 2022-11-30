@@ -71,6 +71,13 @@ Several versions of the download scheduler have been implemented to optimize the
 Related PRs：
 - https://github.com/nervosnetwork/ckb/pull/3689
 
+#### Resize yamux window
+
+Related PRs：
+- https://github.com/nervosnetwork/ckb/pull/3629
+
+Reduced output transmission consumption helps improve performance
+
 ### Non-default configuration
 
 #### Skip verification
