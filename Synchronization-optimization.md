@@ -27,7 +27,7 @@ Related PRs：
 - https://github.com/nervosnetwork/ckb/pull/1957
 - https://github.com/nervosnetwork/ckb/pull/3702
 
-During the synchronization process, if you need to download a block to a remote node, the problem to solve is how to know that the other party's best-known header is on the main chain of your own synchronization header while being higher than your own local tip header. As long as this problem is solved, any node can be a download source.
+During the synchronization process, if you need to download a block from a remote node, the problem to solve is how to know that the other party's best-known header is on the main chain of your own synchronization header while being higher than your own local tip header. As long as this problem is solved, any node can be a download source.
 
 The IBD(Initial Block Download) process is silently processing a lot of messages. Now we just need to save the locator in the `get_headers` message sent by the other side, so that we can find the best-known header of the other side based on the local header map and enable the parallel downloading capability.
 
